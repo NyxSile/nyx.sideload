@@ -436,22 +436,22 @@
         <span class="lbl">DNS-профиль</span>
         <span class="sub">.mobileconfig</span>
       </a>
-      <a class="shelf-item" style="left: 41%; top: 20%;" href="../certs/Chengdu_Railway_Bureau.zip" download>
+      <a class="shelf-item" style="left: 41%; top: 20%;" href="../certs/NongHyup_Agribusiness_Group_Inc.zip" download>
         <span class="ico"><svg viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span>
-        <span class="lbl">Chengdu Cert</span>
+        <span class="lbl">NongHyup Cert</span>
         <span class="sub">Pass: AppleP12.com</span>
       </a>
 
       <!-- Shelf 2 (Middle Shelf): IPA Signers -->
-      <a class="shelf-item" style="left: 25%; top: 38%;" href="../ipas/esign/esign-chengdu-railway-bureau.ipa" download>
+      <a class="shelf-item" style="left: 25%; top: 38%;" href="../ipas/esign/esign-nonghyup-agribusiness-group-inc.ipa" download>
         <span class="ico"><img src="../icons/esign.png" alt="ESign" /></span>
         <span class="lbl">ESign .ipa</span>
-        <span class="sub">Chengdu Rail</span>
+        <span class="sub">NongHyup</span>
       </a>
-      <a class="shelf-item" style="left: 41%; top: 38%;" href="../ipas/ksign/ksign-chengdu-railway-bureau.ipa" download>
+      <a class="shelf-item" style="left: 41%; top: 38%;" href="../ipas/ksign/ksign-nonghyup-agribusiness-group-inc.ipa" download>
         <span class="ico"><img src="../icons/ksign.png" alt="KSign" /></span>
         <span class="lbl">KSign .ipa</span>
-        <span class="sub">Chengdu Rail</span>
+        <span class="sub">NongHyup</span>
       </a>
 
       <!-- Shelf 3 (Lower Shelf): Links -->
@@ -707,8 +707,8 @@
         }),
         install_signer: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Установить KSign (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-chengdu-railway-bureau.plist' },
-          text: '— Теперь сам сайдлоадер. Нажимай на кнопку — iOS спросит разрешение на установку **KSign** (подписан свежим сертификатом **Chengdu Railway Bureau**).\nДождись иконки на рабочем столе.',
+          palms: { label: 'Установить KSign (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— Теперь сам сайдлоадер. Нажимай на кнопку — iOS спросит разрешение на установку **KSign** (подписан свежим сертификатом **NongHyup Agribusiness Group Inc.**).\nДождись иконки на рабочем столе.',
           choices: [
             { label: 'Установилось, но пишет «Ненадёжный разработчик»', primary: true, next: 'trust_cert' },
             { label: 'Хочу ESign вместо KSign', next: 'install_esign' },
@@ -717,8 +717,8 @@
         }),
         install_esign: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Установить ESign (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-chengdu-railway-bureau.plist' },
-          text: '— Вот альтернатива: **ESign** на том же сертификате **Chengdu Railway Bureau**.',
+          palms: { label: 'Установить ESign (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— Вот альтернатива: **ESign** на том же сертификате **NongHyup Agribusiness Group Inc.**.',
           choices: [
             { label: 'Установилось, что дальше?', primary: true, next: 'trust_cert' },
             { label: 'Вернуться к KSign', next: 'install_signer' }
@@ -726,7 +726,7 @@
         }),
         trust_cert: () => ({
           sprite: 'assets/breeze_neutral.png',
-          text: '— Штатная реакция iOS. Зайди в:\n**Настройки → Основные → VPN и управление устройством → Корпоративные приложения (Chengdu Railway Bureau)** и нажми **«Доверять»**.\nНа iOS 16+ также включи **Режим разработчика** в разделе *Конфиденциальность*.',
+          text: '— Штатная реакция iOS. Зайди в:\n**Настройки → Основные → VPN и управление устройством → Корпоративные приложения (NongHyup Agribusiness Group Inc.)** и нажми **«Доверять»**.\nНа iOS 16+ также включи **Режим разработчика** в разделе *Конфиденциальность*.',
           choices: [
             { label: 'Доверила, теперь нужен сертификат внутрь KSign / ESign', primary: true, next: 'cert_import' },
             { label: 'Вылетает при открытии даже после доверия', next: 'escalation' }
@@ -734,8 +734,8 @@
         }),
         cert_import: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Скачать Cert (.zip)', href: '../certs/Chengdu_Railway_Bureau.zip', download: true },
-          text: '— В **KSign** сертификат **Chengdu Railway Bureau** уже вшит внутрь — можешь подписывать любые `.ipa` сразу. Для **ESign** или ручного импорта забирай архив (пароль: **AppleP12.com**).',
+          palms: { label: 'Скачать Cert (.zip)', href: '../certs/NongHyup_Agribusiness_Group_Inc.zip', download: true },
+          text: '— В **KSign** сертификат **NongHyup Agribusiness Group Inc.** уже вшит внутрь — можешь подписывать любые `.ipa` сразу. Для **ESign** или ручного импорта забирай архив (пароль: **AppleP12.com**).',
           choices: [
             { label: 'Скопировать пароль AppleP12.com', action: () => copyText('AppleP12.com', 'Пароль AppleP12.com скопирован') },
             { label: 'Всё работает! Спасибо, Бриз', primary: true, next: 'done' },
@@ -812,8 +812,8 @@
         }),
         install_signer: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Install KSign (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-chengdu-railway-bureau.plist' },
-          text: '— Tap to install **KSign**, pre-signed with **Chengdu Railway Bureau**.',
+          palms: { label: 'Install KSign (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— Tap to install **KSign**, pre-signed with **NongHyup Agribusiness Group Inc.**.',
           choices: [
             { label: 'Installed, says "Untrusted Developer"', primary: true, next: 'trust_cert' },
             { label: 'Install ESign instead', next: 'install_esign' },
@@ -822,8 +822,8 @@
         }),
         install_esign: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Install ESign (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-chengdu-railway-bureau.plist' },
-          text: '— Alternative: **ESign** signed with **Chengdu Railway Bureau**.',
+          palms: { label: 'Install ESign (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— Alternative: **ESign** signed with **NongHyup Agribusiness Group Inc.**.',
           choices: [
             { label: 'Installed, next step →', primary: true, next: 'trust_cert' },
             { label: 'Back to KSign', next: 'install_signer' }
@@ -831,7 +831,7 @@
         }),
         trust_cert: () => ({
           sprite: 'assets/breeze_neutral.png',
-          text: '— Go to **Settings → General → VPN & Device Management → Enterprise Apps (Chengdu Railway Bureau)** and tap **Trust**.\nOn iOS 16+, also enable **Developer Mode** under Privacy & Security.',
+          text: '— Go to **Settings → General → VPN & Device Management → Enterprise Apps (NongHyup Agribusiness Group Inc.)** and tap **Trust**.\nOn iOS 16+, also enable **Developer Mode** under Privacy & Security.',
           choices: [
             { label: 'Trusted! Now import cert into KSign / ESign', primary: true, next: 'cert_import' },
             { label: 'Still crashing on launch', next: 'escalation' }
@@ -839,8 +839,8 @@
         }),
         cert_import: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'Download Cert (.zip)', href: '../certs/Chengdu_Railway_Bureau.zip', download: true },
-          text: '— **KSign** already comes with **Chengdu Railway Bureau** built in, so you can start signing `.ipa` files right away. For **ESign** or manual import, grab the cert archive (password: **AppleP12.com**).',
+          palms: { label: 'Download Cert (.zip)', href: '../certs/NongHyup_Agribusiness_Group_Inc.zip', download: true },
+          text: '— **KSign** already comes with **NongHyup Agribusiness Group Inc.** built in, so you can start signing `.ipa` files right away. For **ESign** or manual import, grab the cert archive (password: **AppleP12.com**).',
           choices: [
             { label: 'Copy AppleP12.com', action: () => copyText('AppleP12.com', 'Copied AppleP12.com') },
             { label: 'Everything works!', primary: true, next: 'done' },
@@ -915,8 +915,8 @@
         }),
         install_signer: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'KSign 설치 (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-chengdu-railway-bureau.plist' },
-          text: '— 이제 **Chengdu Railway Bureau** 인증서로 서명된 **KSign**을 설치할 차례예요. 버튼을 눌러 설치를 승인하세요.',
+          palms: { label: 'KSign 설치 (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-ksign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— 이제 **NongHyup Agribusiness Group Inc.** 인증서로 서명된 **KSign**을 설치할 차례예요. 버튼을 눌러 설치를 승인하세요.',
           choices: [
             { label: '설치됐는데 "신뢰할 수 없는 개발자"가 뜸', primary: true, next: 'trust_cert' },
             { label: '대신 ESign 설치하기', next: 'install_esign' },
@@ -925,8 +925,8 @@
         }),
         install_esign: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: 'ESign 설치 (Chengdu Rail)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-chengdu-railway-bureau.plist' },
-          text: '— 대안으로 **Chengdu Railway Bureau** 인증서로 서명된 **ESign**도 준비되어 있어요.',
+          palms: { label: 'ESign 설치 (NongHyup)', href: 'itms-services://?action=download-manifest&url=https://nyx.sideload.space/plists/manifest-esign-nonghyup-agribusiness-group-inc.plist' },
+          text: '— 대안으로 **NongHyup Agribusiness Group Inc.** 인증서로 서명된 **ESign**도 준비되어 있어요.',
           choices: [
             { label: '설치 완료, 다음 단계 →', primary: true, next: 'trust_cert' },
             { label: 'KSign으로 돌아가기', next: 'install_signer' }
@@ -934,7 +934,7 @@
         }),
         trust_cert: () => ({
           sprite: 'assets/breeze_neutral.png',
-          text: '— **설정 → 일반 → VPN 및 기기 관리 → 기업용 앱 (Chengdu Railway Bureau)**으로 이동해 **신뢰**를 눌러주세요.\niOS 16 이상에서는 *개인정보 보호 및 보안*에서 **개발자 모드**도 켜야 해요.',
+          text: '— **설정 → 일반 → VPN 및 기기 관리 → 기업용 앱 (NongHyup Agribusiness Group Inc.)**으로 이동해 **신뢰**를 눌러주세요.\niOS 16 이상에서는 *개인정보 보호 및 보안*에서 **개발자 모드**도 켜야 해요.',
           choices: [
             { label: '신뢰 완료! KSign / ESign에 인증서 넣기', primary: true, next: 'cert_import' },
             { label: '실행하자마자 튕김', next: 'escalation' }
@@ -942,8 +942,8 @@
         }),
         cert_import: () => ({
           sprite: 'assets/breeze_palms.png',
-          palms: { label: '인증서 (.zip) 다운로드', href: '../certs/Chengdu_Railway_Bureau.zip', download: true },
-          text: '— **KSign**에는 **Chengdu Railway Bureau** 인증서가 이미 내장되어 있어 바로 `.ipa` 서명이 가능해요. **ESign** 또는 수동 가져오기용 파일은 여기서 받으세요 (비밀번호: **AppleP12.com**).',
+          palms: { label: '인증서 (.zip) 다운로드', href: '../certs/NongHyup_Agribusiness_Group_Inc.zip', download: true },
+          text: '— **KSign**에는 **NongHyup Agribusiness Group Inc.** 인증서가 이미 내장되어 있어 바로 `.ipa` 서명이 가능해요. **ESign** 또는 수동 가져오기용 파일은 여기서 받으세요 (비밀번호: **AppleP12.com**).',
           choices: [
             { label: 'AppleP12.com 복사', action: () => copyText('AppleP12.com', 'AppleP12.com 복사됨') },
             { label: '모두 정상 작동해요!', primary: true, next: 'done' },

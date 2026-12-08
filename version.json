@@ -7,6 +7,14 @@
     "size": "22.7 MB",
     "updated": "2026-11-20T04:20:51+05:00"
   },
+  "esign-nonghyup-agribusiness-group-inc": {
+    "version": "2.0",
+    "app": "ESign",
+    "bundle": "khoin.esign.dvn",
+    "ipa": "ipas/esign/esign-nonghyup-agribusiness-group-inc.ipa",
+    "size": "22.7 MB",
+    "updated": "2026-12-08T10:59:36.055829+00:00"
+  },
   "esign": {
     "version": "2.0",
     "app": "ESign",
@@ -31,6 +39,14 @@
     "size": "31.0 MB",
     "updated": "2026-11-20T04:20:51+05:00"
   },
+  "ksign-nonghyup-agribusiness-group-inc": {
+    "version": "1.6",
+    "app": "KSign",
+    "bundle": "nya.asami.ksign",
+    "ipa": "ipas/ksign/ksign-nonghyup-agribusiness-group-inc.ipa",
+    "size": "31.0 MB",
+    "updated": "2026-12-08T10:59:36.179513+00:00"
+  },
   "ksign": {
     "version": "1.6",
     "app": "KSign",
@@ -47,6 +63,14 @@
     "size": "3.1 MB",
     "updated": "2026-11-20T07:11:24+05:00"
   },
+  "nsign-nonghyup-agribusiness-group-inc": {
+    "version": "0.4",
+    "app": "N.Sign",
+    "bundle": "nyx.sideload.nsign",
+    "ipa": "ipas/nsign/nsign-nonghyup-agribusiness-group-inc.ipa",
+    "size": "3.1 MB",
+    "updated": "2026-12-08T11:00:06.814225+00:00"
+  },
   "nsign": {
     "version": "0.4",
     "app": "N.Sign",
@@ -56,13 +80,13 @@
     "updated": "2026-11-20T07:11:24+05:00"
   },
   "base_url": "https://sideload.nyxsile.lol",
-  "generated_at": "2026-11-20T02:11:41.323567+00:00",
+  "generated_at": "2026-12-08T11:00:09.935809+00:00",
   "latest": {
     "version": "0.4",
     "app": "N.Sign",
     "bundle": "nyx.sideload.nsign",
-    "ipa": "ipas/nsign/nsign.ipa",
+    "ipa": "ipas/nsign/nsign-nonghyup-agribusiness-group-inc.ipa",
     "size": "3.1 MB",
-    "updated": "2026-11-20T07:11:24+05:00"
+    "updated": "2026-12-08T11:00:06.814225+00:00"
   }
 }

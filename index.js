@@ -82,9 +82,9 @@ const i18n = {
     "cert-active": "Активен",
     "cert-revoked": "Отозван (только с DNS)",
     "sec-cert-download-label": "Сертификат",
-    "cert-card-title": "Сертификат Chengdu Railway Bureau",
-    "cert-card-sub": "Годен до 2 октября 2027 г. Пароль к .p12: AppleP12.com",
-    "cert-valid-until": "Годен до: 2 октября 2027 г.",
+    "cert-card-title": "Сертификат NongHyup Agribusiness Group Inc.",
+    "cert-card-sub": "Годен до 1 июля 2027 г. Пароль к .p12: AppleP12.com",
+    "cert-valid-until": "Годен до: 1 июля 2027 г.",
     "cert-pwd-label": "Пароль:",
     "btn-download-cert-zip": "Скачать сертификат (.zip)",
     "btn-copy-pwd": "Скопировать пароль",
@@ -275,9 +275,9 @@ const i18n = {
     "cert-active": "Active",
     "cert-revoked": "Revoked (DNS only)",
     "sec-cert-download-label": "Certificate",
-    "cert-card-title": "Chengdu Railway Bureau Certificate",
-    "cert-card-sub": "Valid until October 2, 2027. Password for .p12: AppleP12.com",
-    "cert-valid-until": "Valid until: October 2, 2027",
+    "cert-card-title": "NongHyup Agribusiness Group Inc. Certificate",
+    "cert-card-sub": "Valid until July 1, 2027. Password for .p12: AppleP12.com",
+    "cert-valid-until": "Valid until: July 1, 2027",
     "cert-pwd-label": "Password:",
     "btn-download-cert-zip": "Download Cert Archive (.zip)",
     "btn-copy-pwd": "Copy Password",
@@ -468,9 +468,9 @@ const i18n = {
     "cert-active": "활성",
     "cert-revoked": "만료됨 (DNS 전용)",
     "sec-cert-download-label": "인증서",
-    "cert-card-title": "Chengdu Railway Bureau 인증서",
-    "cert-card-sub": "2027년 10월 2일까지 유효. .p12 비밀번호: AppleP12.com",
-    "cert-valid-until": "유효 기간: 2027년 10월 2일",
+    "cert-card-title": "NongHyup Agribusiness Group Inc. 인증서",
+    "cert-card-sub": "2027년 7월 1일까지 유효. .p12 비밀번호: AppleP12.com",
+    "cert-valid-until": "유효 기간: 2027년 7월 1일",
     "cert-pwd-label": "비밀번호:",
     "btn-download-cert-zip": "인증서 다운로드 (.zip)",
     "btn-copy-pwd": "비밀번호 복사",
@@ -981,7 +981,7 @@ async function loadMetadata() {
       const el = document.querySelector('#card-ksign .tool-meta-new span:nth-child(2)');
       if (el) el.textContent = 'v' + appMetadata['ksign'].version;
     }
-    const nsignMeta = appMetadata['nsign-chengdu-railway-bureau'] || appMetadata['nsign'];
+    const nsignMeta = appMetadata['nsign-nonghyup-agribusiness-group-inc'] || appMetadata['nsign'];
     if (nsignMeta) {
       const el = document.querySelector('#card-nsign .tool-meta-new span:nth-child(2)');
       if (el) el.textContent = nsignMeta.version.startsWith('n') ? nsignMeta.version : ('n' + nsignMeta.version);
@@ -1011,7 +1011,10 @@ function updateModalMetadata() {
   if (bundle) bundle.textContent = meta.bundle || (activeTool === 'esign' ? 'p3.xyz.yyyue.esign' : (activeTool === 'ksign' ? 'nya.asami.ksign' : 'nyx.sideload.nsign'));
 
   if (statusDot && statusText) {
-    if (cert === 'chengdu-railway-bureau') {
+    if (cert === 'nonghyup-agribusiness-group-inc') {
+      statusDot.className = 'status-dot ok';
+      statusText.textContent = t('cert-active') || 'Активен';
+    } else if (cert === 'chengdu-railway-bureau') {
       statusDot.className = 'status-dot err';
       statusText.textContent = t('cert-revoked') || 'Отозван (только с DNS)';
     } else {
@@ -1243,10 +1246,10 @@ document.getElementById('btn-nsign-install').addEventListener('click', () => {
   const finalBaseUrl = appMetadata.base_url || 'https://nyx.sideload.space';
   setTimeout(() => {
     if (isIOS) {
-      const manifest = `${finalBaseUrl}/plists/manifest-ksign-chengdu-railway-bureau.plist?v=${Date.now()}`;
+      const manifest = `${finalBaseUrl}/plists/manifest-ksign-nonghyup-agribusiness-group-inc.plist?v=${Date.now()}`;
       window.location.href = `itms-services://?action=download-manifest&url=${encodeURIComponent(manifest)}`;
     } else {
-      window.location.href = `${finalBaseUrl}/ipas/ksign/ksign-chengdu-railway-bureau.ipa`;
+      window.location.href = `${finalBaseUrl}/ipas/ksign/ksign-nonghyup-agribusiness-group-inc.ipa`;
     }
   }, 1000);
 });
@@ -1255,7 +1258,7 @@ document.getElementById('btn-nsign-download').addEventListener('click', () => {
   showToast(t('toast-installing'));
   const finalBaseUrl = appMetadata.base_url || 'https://nyx.sideload.space';
   setTimeout(() => {
-    window.location.href = `${finalBaseUrl}/ipas/ksign/ksign-chengdu-railway-bureau.ipa`;
+    window.location.href = `${finalBaseUrl}/ipas/ksign/ksign-nonghyup-agribusiness-group-inc.ipa`;
   }, 1000);
 });
 function resetNSignForm() {
